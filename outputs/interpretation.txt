@@ -1,0 +1,1 @@
+The sales distribution shows moderate variability with visible outliers. The skewness value is 0.32, indicating the direction of skew. Boxplots highlight differences between regions and reveal spread and median variations.
